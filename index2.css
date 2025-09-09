@@ -1,0 +1,85 @@
+.logo a{
+    color: black;
+    text-decoration: none;
+    font-size:15px;
+    font-weight: 600;
+}
+.logo{
+    background-color: #469be6;
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    display: flex;
+}
+.menu{
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    width: 100%;
+    height: 100px;
+}
+.menu ul{
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 15px 0;
+}
+.menu ul li{
+    margin: 0 10px;
+}
+.menu ul li a{
+    color: black;
+    text-decoration: none;
+}
+.menu button{
+    background-color: #fff;
+    border-radius: 5px;
+    border-color: black;
+    padding: 5px 10px;
+    color: #2a4bec;
+    cursor: pointer;
+    margin: 0 auto;
+    display: flex;
+    float: right;
+}
+
+.bg{
+    width: 100%;
+    height: 80%;
+}
+
+.grid-card {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    float: right;
+    margin: 0 100px;
+    padding: 50px 0
+}
+
+.bg::after{
+    content: "";
+    position: absolute;
+    top : 10%;
+    left: 0;
+    width: 100%;
+    height: 70%;
+    background-image: url(gg.png);
+    z-index: -1;
+    background-size: cover;
+    background-position: center;
+}
+
+footer{
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding-bottom: -500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 100%
+
+}
